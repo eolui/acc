@@ -46,6 +46,4 @@ Staff accounts are matched to gyms by email in `getGymIdFromAdmin` in
 
 ## Limitations
 
-- The app only counts check-ins. There's no check-out, so a gym's count doesn't go down when people
-  leave. A real version would need exit scans or an estimate based on how long people usually stay.
 - Staff accounts are mapped to gyms in code rather than in the database.
