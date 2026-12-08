@@ -9,8 +9,8 @@ Flutter app that shows students how full each gym is before they leave to work o
   their name and email.
 - At the gym entrance, a staff member signs in with that gym's staff account and scans the student's
   QR code with the phone camera.
-- Each scan adds one to that gym's occupancy and logs a check-in with a timestamp. Every hour the
-  counts reset to zero, so the meter shows recent traffic.
+- Each scan adds one to that gym's occupancy and logs a check-in with a timestamp. Every two hours
+  the counts reset to zero, so the meter shows recent traffic.
 - The home screen and the gym list show every gym's occupancy live, as a bar against the gym's
   capacity. The bar turns red at 80% full.
 - Each gym also has a page that lists its equipment.
@@ -45,8 +45,8 @@ each student as a stand-in for the ID.
 Staff accounts are matched to gyms by email in `getGymIdFromAdmin` in
 `lib/screens/admin_scan_page.dart`.
 
-The hourly reset isn't part of this repository, so a new setup needs its own scheduled job (a
-Cloud Function, for example) that sets each gym's `curOccupancy` back to 0 every hour.
+The two-hour reset isn't part of this repository, so a new setup needs its own scheduled job (a
+Cloud Function, for example) that sets each gym's `curOccupancy` back to 0 every two hours.
 
 ## Limitations
 
